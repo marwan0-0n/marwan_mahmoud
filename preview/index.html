@@ -218,6 +218,7 @@ p{margin:0}
 
 /* education + certs */
 .duo{display:grid;grid-template-columns:1fr 1fr;gap:22px}
+.duo.is-single{grid-template-columns:1fr}
 .panel{padding:26px;border-radius:var(--radius);background:linear-gradient(160deg,rgba(255,255,255,.04),rgba(255,255,255,.01));border:1px solid var(--line)}
 .panel h3{font-size:1.12rem;font-weight:650}
 .panel .meta{margin-top:8px;font-size:13px;color:var(--accent);font-weight:600;letter-spacing:.02em}
@@ -897,25 +898,14 @@ if(skip){document.documentElement.className+=' no-intro';}})();
     <div class="container">
       <span class="numeral" aria-hidden="true">05</span>
       <div class="section-head reveal">
-        <span class="label">Education &amp; certifications</span>
+        <span class="label">Education</span>
         <h2>Foundations.</h2>
       </div>
-      <div class="duo">
+      <div class="duo is-single">
         <div class="panel reveal" data-d="1">
           <h3>B.Sc. Management Sciences — Business Information Systems</h3>
           <p class="meta">Sadat Academy for Management Sciences &middot; Graduated June 2026</p>
           <p class="sub">Where the analytics side and the engineering side met: business processes, data systems and the software that holds them together.</p>
-        </div>
-        <div class="panel reveal" data-d="2">
-          <h3>Certifications</h3>
-          <div class="cert">
-            <span class="ico" aria-hidden="true"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><path d="M20 7 9 18l-5-5"/></svg></span>
-            <div><b>Machine Learning Specialization</b><span>DeepLearning.AI</span></div>
-          </div>
-          <div class="cert">
-            <span class="ico" aria-hidden="true"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><path d="M20 7 9 18l-5-5"/></svg></span>
-            <div><b>Neural Networks and Deep Learning</b><span>DeepLearning.AI</span></div>
-          </div>
         </div>
       </div>
     </div>
