@@ -127,7 +127,6 @@ p{margin:0}
 
 /* sections */
 .section{position:relative;padding:clamp(72px,9vw,124px) 0;border-top:1px solid rgba(255,255,255,.05)}
-#education{padding-bottom:clamp(44px,4vw,64px)}
 #contact{padding-top:clamp(44px,4vw,64px)}
 .section-head{max-width:720px;margin-bottom:clamp(34px,5vw,56px)}
 .section-head p{max-width:60ch}
@@ -216,7 +215,7 @@ p{margin:0}
 .logo-tile:hover{transform:translateY(-4px) scale(1.03);box-shadow:0 20px 34px -18px rgba(111,168,255,.55)}
 .logo-tile img{width:40px;height:40px;object-fit:contain}
 
-/* education + certs */
+/* certificates */
 .duo{display:grid;grid-template-columns:1fr 1fr;gap:22px}
 .duo.is-single{grid-template-columns:1fr}
 .panel{padding:26px;border-radius:var(--radius);background:linear-gradient(160deg,rgba(255,255,255,.04),rgba(255,255,255,.01));border:1px solid var(--line)}
@@ -610,7 +609,6 @@ if(skip){document.documentElement.className+=' no-intro';}})();
   <a href="#experience" aria-label="Experience"><span>Experience</span></a>
   <a href="#work" aria-label="Work"><span>Work</span></a>
   <a href="#skills" aria-label="Skills"><span>Skills</span></a>
-  <a href="#education" aria-label="Education"><span>Education</span></a>
   <a href="#contact" aria-label="Contact"><span>Contact</span></a>
 </nav>
 <main id="main">
@@ -893,34 +891,12 @@ if(skip){document.documentElement.className+=' no-intro';}})();
         </div>
       </div>
 
-      <div class="band" aria-hidden="true">
-        <div class="band-track" id="bandTrack">
-          <b>Python<i>&#9670;</i>TensorFlow<i>&#9670;</i>LangChain<i>&#9670;</i>RAG<i>&#9670;</i>Streamlit<i>&#9670;</i>Computer vision<i>&#9670;</i>NLP<i>&#9670;</i>SQL<i>&#9670;</i>Docker<i>&#9670;</i>Oracle APEX<i>&#9670;</i></b>
-        </div>
-      </div>
-    </div>
-  </section>
-
-  <section class="section" id="education">
-    <div class="container">
-      <span class="numeral" aria-hidden="true">05</span>
-      <div class="section-head reveal">
-        <span class="label">Education</span>
-        <h2>Foundations.</h2>
-      </div>
-      <div class="duo is-single">
-        <div class="panel reveal" data-d="1">
-          <h3>B.Sc. Management Sciences — Business Information Systems</h3>
-          <p class="meta">Sadat Academy for Management Sciences &middot; Graduated June 2026</p>
-          <p class="sub">Where the analytics side and the engineering side met: business processes, data systems and the software that holds them together.</p>
-        </div>
-      </div>
     </div>
   </section>
 
   <section class="section" id="certificates">
     <div class="container">
-      <span class="numeral" aria-hidden="true">06</span>
+      <span class="numeral" aria-hidden="true">05</span>
       <div class="section-head reveal">
         <span class="label">Certificates</span>
         <h2>The papers behind it.</h2>
@@ -1255,10 +1231,6 @@ if(skip){document.documentElement.className+=' no-intro';}})();
   /* ---------- v3 interaction layer ---------- */
   var touchOnly = window.matchMedia("(hover: none) and (pointer: coarse)").matches;
   var fine = !touchOnly;
-
-  /* seamless type band */
-  var band = $("#bandTrack");
-  if (band) { band.innerHTML = band.innerHTML + band.innerHTML; }
 
   /* clip-path media reveals: observe the card, not the clipped element
      (a clip-path'd element has zero visible area, so it never intersects) */
