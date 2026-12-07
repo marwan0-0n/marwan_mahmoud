@@ -1,0 +1,33 @@
+<!doctype html><html lang="en"><head><meta charset="utf-8"><meta name="viewport" content="width=device-width,initial-scale=1">
+<title>Intro B — curtain split</title><style>
+:root{--bg:#060a12;--ink:#f2f5fb;--mut:#9fb0c9;--acc:#7c9cff}
+*{margin:0;padding:0;box-sizing:border-box}
+html,body{height:100%;background:var(--bg);color:var(--ink);font-family:-apple-system,BlinkMacSystemFont,"Segoe UI",Helvetica,Arial,sans-serif;overflow:hidden}
+.hero{position:absolute;inset:0;display:grid;place-items:center;text-align:center;padding:28px}
+.hero-in{opacity:0;transform:translateY(10px);transition:opacity .8s ease .15s,transform .8s cubic-bezier(.22,1,.36,1) .15s}
+body.clear .hero-in{opacity:1;transform:none}
+.hero h1{font-family:Georgia,"Times New Roman",serif;font-size:clamp(2.2rem,11vw,4.6rem);line-height:.92;letter-spacing:-.03em}
+.hero p{margin-top:14px;color:var(--mut);font-size:14px}
+.hero .btn{margin-top:26px;display:inline-block;padding:12px 20px;border-radius:999px;background:var(--acc);color:#0a1020;font-weight:600;font-size:14px}
+.intro{position:absolute;inset:0;z-index:5;pointer-events:none}
+.pane{position:absolute;left:0;right:0;height:50.4%;background:var(--bg);display:flex;align-items:flex-end;justify-content:center;transition:transform .85s cubic-bezier(.7,0,.9,.4)}
+.pane.top{top:0;align-items:flex-end}
+.pane.bot{bottom:0;align-items:flex-start}
+.pane span{font-family:Georgia,"Times New Roman",serif;font-size:clamp(2.4rem,12vw,5rem);line-height:.86;letter-spacing:-.045em;display:block;opacity:0;transition:opacity .45s ease,letter-spacing .6s ease}
+.intro.on .pane span{opacity:1;letter-spacing:-.06em}
+.intro.open .pane.top{transform:translateY(-101%)}
+.intro.open .pane.bot{transform:translateY(101%)}
+.seam{position:absolute;left:0;right:0;top:50%;height:1px;background:rgba(255,255,255,.18);transform:scaleX(0);transition:transform .5s ease;z-index:6}
+.intro.on .seam{transform:scaleX(1)}
+.intro.open .seam{opacity:0;transition:opacity .3s ease}
+.replay{position:fixed;left:50%;bottom:14px;transform:translateX(-50%);z-index:20;background:#101828;color:#cfe0ff;border:1px solid #2a3a5c;border-radius:999px;padding:9px 16px;font-size:12px;cursor:pointer}
+</style></head><body>
+<div class="hero"><div class="hero-in"><h1>Marwan<br>Mahmoud</h1><p>I build machine learning systems that ship.</p><div class="btn">View my work</div></div></div>
+<div class="intro" id="i"><div class="pane top"><span>Marwan</span></div><div class="seam"></div><div class="pane bot"><span>Mahmoud</span></div></div>
+<button class="replay" onclick="location.replace(location.pathname+'?r='+Date.now())">Replay</button>
+<script>
+var i=document.getElementById('i');
+requestAnimationFrame(function(){i.classList.add('on');});
+setTimeout(function(){i.classList.add('open');document.body.classList.add('clear');},780);
+setTimeout(function(){i.style.display='none';},1700);
+</script></body></html>
