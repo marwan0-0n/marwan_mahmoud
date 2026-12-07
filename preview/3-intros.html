@@ -1,0 +1,150 @@
+<!doctype html><html lang="en"><head><meta charset="utf-8"><meta name="viewport" content="width=device-width,initial-scale=1">
+<title>Intro directions - Marwan Mahmoud</title><style>
+:root{--bg:#0a0e17;--ink:#f2f5fb;--mut:#9fb0c9;--line:rgba(255,255,255,.12)}
+*{margin:0;padding:0;box-sizing:border-box}
+body{background:var(--bg);color:var(--ink);font-family:-apple-system,BlinkMacSystemFont,"Segoe UI",Helvetica,Arial,sans-serif;padding:28px 20px 60px}
+header{max-width:1180px;margin:0 auto 26px}
+h1{font-family:Georgia,"Times New Roman",serif;font-size:clamp(1.7rem,3.4vw,2.6rem);letter-spacing:-.02em;line-height:1}
+header p{color:var(--mut);margin-top:10px;font-size:14px;max-width:70ch;line-height:1.6}
+.grid{display:grid;grid-template-columns:repeat(3,1fr);gap:22px;max-width:1180px;margin:0 auto}
+.card{border:1px solid var(--line);border-radius:16px;padding:14px;background:rgba(255,255,255,.02)}
+.card h2{font-size:15px;margin-bottom:4px}
+.card p{color:var(--mut);font-size:12.5px;line-height:1.55;min-height:52px}
+.phone{position:relative;width:100%;aspect-ratio:390/780;border-radius:12px;overflow:hidden;border:1px solid var(--line);background:#060a12;margin:10px 0 12px}
+.phone iframe{position:absolute;top:0;left:0;width:390px;height:780px;border:0;transform-origin:0 0}
+.row{display:flex;gap:10px;align-items:center}
+.row button{flex:0 0 auto;min-width:120px;margin:0 auto}
+button,.open{flex:1;text-align:center;padding:10px 12px;border-radius:10px;font:inherit;font-size:12.5px;cursor:pointer;text-decoration:none;border:1px solid var(--line);background:rgba(255,255,255,.04);color:var(--ink)}
+button:hover,.open:hover{border-color:rgba(255,255,255,.34)}
+.note{max-width:1180px;margin:26px auto 0;color:var(--mut);font-size:12.5px;line-height:1.7;border-top:1px solid var(--line);padding-top:16px}
+@media (max-width:900px){.grid{grid-template-columns:1fr;max-width:430px}header{max-width:430px}.note{max-width:430px}}
+</style></head><body>
+<header>
+  <h1>Three ways the site can open.</h1>
+  <p>Each one plays on its own, then settles into a plain mock of the homepage so you can judge the transition, not the content. Tap Replay to watch again. Pick one and I will build it into the real page.</p>
+</header>
+<div class="grid">
+  <div class="card">
+    <h2>A - Type push</h2>
+    <p>The name is the screen. It holds, tightens its letter spacing, then pushes through the camera and the page is behind it.</p>
+    <div class="phone"><iframe title="Intro A" srcdoc="&lt;!doctype html&gt;&lt;html lang=&quot;en&quot;&gt;&lt;head&gt;&lt;meta charset=&quot;utf-8&quot;&gt;&lt;meta name=&quot;viewport&quot; content=&quot;width=device-width,initial-scale=1&quot;&gt;
+&lt;title&gt;Intro A — type push&lt;/title&gt;&lt;style&gt;
+:root{--bg:#060a12;--ink:#f2f5fb;--mut:#9fb0c9;--acc:#7c9cff}
+*{margin:0;padding:0;box-sizing:border-box}
+html,body{height:100%;background:var(--bg);color:var(--ink);font-family:-apple-system,BlinkMacSystemFont,&quot;Segoe UI&quot;,Helvetica,Arial,sans-serif;overflow:hidden}
+.hero{position:absolute;inset:0;display:grid;place-items:center;text-align:center;padding:28px}
+.hero-in{transform:scale(1.06);opacity:0;transition:transform .9s cubic-bezier(.22,1,.36,1),opacity .7s ease}
+body.clear .hero-in{transform:none;opacity:1}
+.hero h1{font-family:Georgia,&quot;Times New Roman&quot;,serif;font-size:clamp(2.2rem,11vw,4.6rem);line-height:.92;letter-spacing:-.03em}
+.hero p{margin-top:14px;color:var(--mut);font-size:14px;letter-spacing:.02em}
+.hero .btn{margin-top:26px;display:inline-block;padding:12px 20px;border-radius:999px;background:var(--acc);color:#0a1020;font-weight:600;font-size:14px}
+.intro{position:absolute;inset:0;display:grid;place-items:center;background:var(--bg);overflow:hidden;z-index:5}
+.word{font-family:Georgia,&quot;Times New Roman&quot;,serif;font-size:clamp(2.4rem,12vw,5rem);letter-spacing:-.04em;line-height:.9;text-align:center;
+  transform:scale(.86);opacity:0;transition:transform .7s cubic-bezier(.22,1,.36,1),opacity .5s ease,letter-spacing .7s ease}
+.intro.on .word{transform:scale(1);opacity:1;letter-spacing:-.055em}
+.intro .sub{margin-top:10px;font-size:10px;letter-spacing:.32em;text-transform:uppercase;color:var(--mut);opacity:0;transition:opacity .5s ease .25s}
+.intro.on .sub{opacity:.75}
+.intro.push{background:transparent}
+.intro.push .word{transform:scale(7);opacity:0;transition:transform .85s cubic-bezier(.6,.02,.92,.32),opacity .45s ease .18s}
+.intro.push .sub{opacity:0;transition:opacity .3s ease}
+.replay{position:fixed;left:50%;bottom:14px;transform:translateX(-50%);z-index:20;background:#101828;color:#cfe0ff;border:1px solid #2a3a5c;border-radius:999px;padding:9px 16px;font-size:12px;cursor:pointer}
+&lt;/style&gt;&lt;/head&gt;&lt;body&gt;
+&lt;div class=&quot;hero&quot;&gt;&lt;div class=&quot;hero-in&quot;&gt;&lt;h1&gt;Marwan&lt;br&gt;Mahmoud&lt;/h1&gt;&lt;p&gt;I build machine learning systems that ship.&lt;/p&gt;&lt;div class=&quot;btn&quot;&gt;View my work&lt;/div&gt;&lt;/div&gt;&lt;/div&gt;
+&lt;div class=&quot;intro&quot; id=&quot;i&quot;&gt;&lt;div&gt;&lt;div class=&quot;word&quot;&gt;Marwan&lt;br&gt;Mahmoud&lt;/div&gt;&lt;div class=&quot;sub&quot;&gt;AI / Machine Learning Engineer&lt;/div&gt;&lt;/div&gt;&lt;/div&gt;
+&lt;script&gt;
+var i=document.getElementById(&#x27;i&#x27;);
+requestAnimationFrame(function(){i.classList.add(&#x27;on&#x27;);});
+setTimeout(function(){i.classList.add(&#x27;push&#x27;);document.body.classList.add(&#x27;clear&#x27;);},700);
+setTimeout(function(){i.style.display=&#x27;none&#x27;;},1600);
+&lt;/script&gt;&lt;/body&gt;&lt;/html&gt;
+"></iframe></div>
+    <div class="row"><button onclick="replay(0)">Replay</button></div>
+  </div>
+  <div class="card">
+    <h2>B - Curtain split</h2>
+    <p>Two panels hold the first and last name either side of a hairline. They part vertically and the page opens between them.</p>
+    <div class="phone"><iframe title="Intro B" srcdoc="&lt;!doctype html&gt;&lt;html lang=&quot;en&quot;&gt;&lt;head&gt;&lt;meta charset=&quot;utf-8&quot;&gt;&lt;meta name=&quot;viewport&quot; content=&quot;width=device-width,initial-scale=1&quot;&gt;
+&lt;title&gt;Intro B — curtain split&lt;/title&gt;&lt;style&gt;
+:root{--bg:#060a12;--ink:#f2f5fb;--mut:#9fb0c9;--acc:#7c9cff}
+*{margin:0;padding:0;box-sizing:border-box}
+html,body{height:100%;background:var(--bg);color:var(--ink);font-family:-apple-system,BlinkMacSystemFont,&quot;Segoe UI&quot;,Helvetica,Arial,sans-serif;overflow:hidden}
+.hero{position:absolute;inset:0;display:grid;place-items:center;text-align:center;padding:28px}
+.hero-in{opacity:0;transform:translateY(10px);transition:opacity .8s ease .15s,transform .8s cubic-bezier(.22,1,.36,1) .15s}
+body.clear .hero-in{opacity:1;transform:none}
+.hero h1{font-family:Georgia,&quot;Times New Roman&quot;,serif;font-size:clamp(2.2rem,11vw,4.6rem);line-height:.92;letter-spacing:-.03em}
+.hero p{margin-top:14px;color:var(--mut);font-size:14px}
+.hero .btn{margin-top:26px;display:inline-block;padding:12px 20px;border-radius:999px;background:var(--acc);color:#0a1020;font-weight:600;font-size:14px}
+.intro{position:absolute;inset:0;z-index:5;pointer-events:none}
+.pane{position:absolute;left:0;right:0;height:50.4%;background:var(--bg);display:flex;align-items:flex-end;justify-content:center;transition:transform .85s cubic-bezier(.7,0,.9,.4)}
+.pane.top{top:0;align-items:flex-end}
+.pane.bot{bottom:0;align-items:flex-start}
+.pane span{font-family:Georgia,&quot;Times New Roman&quot;,serif;font-size:clamp(2.4rem,12vw,5rem);line-height:.86;letter-spacing:-.045em;display:block;opacity:0;transition:opacity .45s ease,letter-spacing .6s ease}
+.intro.on .pane span{opacity:1;letter-spacing:-.06em}
+.intro.open .pane.top{transform:translateY(-101%)}
+.intro.open .pane.bot{transform:translateY(101%)}
+.seam{position:absolute;left:0;right:0;top:50%;height:1px;background:rgba(255,255,255,.18);transform:scaleX(0);transition:transform .5s ease;z-index:6}
+.intro.on .seam{transform:scaleX(1)}
+.intro.open .seam{opacity:0;transition:opacity .3s ease}
+.replay{position:fixed;left:50%;bottom:14px;transform:translateX(-50%);z-index:20;background:#101828;color:#cfe0ff;border:1px solid #2a3a5c;border-radius:999px;padding:9px 16px;font-size:12px;cursor:pointer}
+&lt;/style&gt;&lt;/head&gt;&lt;body&gt;
+&lt;div class=&quot;hero&quot;&gt;&lt;div class=&quot;hero-in&quot;&gt;&lt;h1&gt;Marwan&lt;br&gt;Mahmoud&lt;/h1&gt;&lt;p&gt;I build machine learning systems that ship.&lt;/p&gt;&lt;div class=&quot;btn&quot;&gt;View my work&lt;/div&gt;&lt;/div&gt;&lt;/div&gt;
+&lt;div class=&quot;intro&quot; id=&quot;i&quot;&gt;&lt;div class=&quot;pane top&quot;&gt;&lt;span&gt;Marwan&lt;/span&gt;&lt;/div&gt;&lt;div class=&quot;seam&quot;&gt;&lt;/div&gt;&lt;div class=&quot;pane bot&quot;&gt;&lt;span&gt;Mahmoud&lt;/span&gt;&lt;/div&gt;&lt;/div&gt;
+&lt;script&gt;
+var i=document.getElementById(&#x27;i&#x27;);
+requestAnimationFrame(function(){i.classList.add(&#x27;on&#x27;);});
+setTimeout(function(){i.classList.add(&#x27;open&#x27;);document.body.classList.add(&#x27;clear&#x27;);},780);
+setTimeout(function(){i.style.display=&#x27;none&#x27;;},1700);
+&lt;/script&gt;&lt;/body&gt;&lt;/html&gt;
+"></iframe></div>
+    <div class="row"><button onclick="replay(1)">Replay</button></div>
+  </div>
+  <div class="card">
+    <h2>C - Rule stack</h2>
+    <p>Three horizontal bands wipe in one after another, each carrying a line of the name, then wipe away to the page.</p>
+    <div class="phone"><iframe title="Intro C" srcdoc="&lt;!doctype html&gt;&lt;html lang=&quot;en&quot;&gt;&lt;head&gt;&lt;meta charset=&quot;utf-8&quot;&gt;&lt;meta name=&quot;viewport&quot; content=&quot;width=device-width,initial-scale=1&quot;&gt;
+&lt;title&gt;Intro C — rule stack&lt;/title&gt;&lt;style&gt;
+:root{--bg:#060a12;--ink:#f2f5fb;--mut:#9fb0c9;--acc:#7c9cff}
+*{margin:0;padding:0;box-sizing:border-box}
+html,body{height:100%;background:var(--bg);color:var(--ink);font-family:-apple-system,BlinkMacSystemFont,&quot;Segoe UI&quot;,Helvetica,Arial,sans-serif;overflow:hidden}
+.hero{position:absolute;inset:0;display:grid;place-items:center;text-align:center;padding:28px}
+.hero-in{opacity:0;transform:scale(1.02);transition:opacity .7s ease,transform .8s cubic-bezier(.22,1,.36,1)}
+body.clear .hero-in{opacity:1;transform:none}
+.hero h1{font-family:Georgia,&quot;Times New Roman&quot;,serif;font-size:clamp(2.2rem,11vw,4.6rem);line-height:.92;letter-spacing:-.03em}
+.hero p{margin-top:14px;color:var(--mut);font-size:14px}
+.hero .btn{margin-top:26px;display:inline-block;padding:12px 20px;border-radius:999px;background:var(--acc);color:#0a1020;font-weight:600;font-size:14px}
+.intro{position:absolute;inset:0;z-index:5;display:flex;flex-direction:column;justify-content:center;gap:0;background:var(--bg);overflow:hidden}
+.row{position:relative;height:20%;display:flex;align-items:center;padding:0 22px;overflow:hidden}
+.bar{position:absolute;left:0;right:0;height:100%;background:var(--bg);transform:scaleX(0);transform-origin:left;transition:transform .55s cubic-bezier(.65,0,.35,1)}
+.intro.on .bar{transform:scaleX(1)}
+.row .txt{position:relative;z-index:2;font-family:Georgia,&quot;Times New Roman&quot;,serif;font-size:clamp(1.6rem,7vw,2.6rem);letter-spacing:-.03em;opacity:0;transform:translateY(8px);transition:opacity .4s ease,transform .5s ease}
+.intro.on .row .txt{opacity:1;transform:none}
+.intro.open .intro{background:transparent}
+.intro.open .bar{transform:scaleX(0);transform-origin:right;transition:transform .6s cubic-bezier(.65,0,.35,1)}
+.intro.open .row .txt{opacity:0;transition:opacity .25s ease}
+.replay{position:fixed;left:50%;bottom:14px;transform:translateX(-50%);z-index:20;background:#101828;color:#cfe0ff;border:1px solid #2a3a5c;border-radius:999px;padding:9px 16px;font-size:12px;cursor:pointer}
+&lt;/style&gt;&lt;/head&gt;&lt;body&gt;
+&lt;div class=&quot;hero&quot;&gt;&lt;div class=&quot;hero-in&quot;&gt;&lt;h1&gt;Marwan&lt;br&gt;Mahmoud&lt;/h1&gt;&lt;p&gt;I build machine learning systems that ship.&lt;/p&gt;&lt;div class=&quot;btn&quot;&gt;View my work&lt;/div&gt;&lt;/div&gt;&lt;/div&gt;
+&lt;div class=&quot;intro&quot; id=&quot;i&quot;&gt;
+  &lt;div class=&quot;row&quot;&gt;&lt;div class=&quot;bar&quot; style=&quot;transition-delay:0ms&quot;&gt;&lt;/div&gt;&lt;div class=&quot;txt&quot; style=&quot;transition-delay:60ms&quot;&gt;Marwan&lt;/div&gt;&lt;/div&gt;
+  &lt;div class=&quot;row&quot;&gt;&lt;div class=&quot;bar&quot; style=&quot;transition-delay:80ms&quot;&gt;&lt;/div&gt;&lt;div class=&quot;txt&quot; style=&quot;transition-delay:140ms&quot;&gt;Mahmoud&lt;/div&gt;&lt;/div&gt;
+  &lt;div class=&quot;row&quot;&gt;&lt;div class=&quot;bar&quot; style=&quot;transition-delay:160ms&quot;&gt;&lt;/div&gt;&lt;div class=&quot;txt&quot; style=&quot;transition-delay:220ms;font-size:12px;letter-spacing:.3em;text-transform:uppercase;font-family:inherit;color:#9fb0c9&quot;&gt;AI / Machine Learning Engineer&lt;/div&gt;&lt;/div&gt;
+&lt;/div&gt;
+&lt;script&gt;
+var i=document.getElementById(&#x27;i&#x27;);
+requestAnimationFrame(function(){i.classList.add(&#x27;on&#x27;);});
+setTimeout(function(){i.classList.add(&#x27;open&#x27;);document.body.classList.add(&#x27;clear&#x27;);},820);
+setTimeout(function(){i.style.display=&#x27;none&#x27;;},1700);
+&lt;/script&gt;&lt;/body&gt;&lt;/html&gt;
+"></iframe></div>
+    <div class="row"><button onclick="replay(2)">Replay</button></div>
+  </div>
+</div>
+<p class="note">All three are type and movement only: no images, no filters, no canvas. They finish in about 1.6 seconds and each one is a few kilobytes. If none of them is right, say what feels wrong and I will come back with a different set rather than a tweak of these.</p>
+<script>
+var frames=document.querySelectorAll('.phone iframe');
+var docs=[];frames.forEach(function(f){docs.push(f.getAttribute('srcdoc'));});
+function fit(){frames.forEach(function(f){var b=f.parentElement.getBoundingClientRect();var s=b.width/390;f.style.transform='scale('+s+')';});}
+function replay(i){frames[i].srcdoc=docs[i];}
+window.addEventListener('resize',fit);
+fit();
+</script></body></html>
